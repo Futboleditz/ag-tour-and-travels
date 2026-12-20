@@ -1,0 +1,7 @@
+# Temporary preview files
+font-preview.html
+redesign-preview.html
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
